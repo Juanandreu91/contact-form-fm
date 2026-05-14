@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;700&display=swap" rel="stylesheet">
+
+  <title>Frontend Mentor | Contact form</title>
+
+
+</head>
+<body>
+
+<main class="page">
+
+<!-- titulo-->
+  <section class="form-card">
+    <header>
+      <h1>Contact Us</h1>
+     </header>
+
+<!-- formulario con los campos-->
+  <form class="form" novalidate>
+    <div class="row">
+    <div class="campo">
+      <label for="firstName">First Name<span class="required">*</span></label>
+      <input id="firstName" type="text" name="firstName">
+      <span class="error" aria-live="polite"></span>
+    </div>
+
+    <div class="campo">
+      <label for="lastName">Last Name<span class="required">*</span></label>
+      <input id="lastName" type="text" name="lastName">
+      <span class="error" aria-live="polite"></span>
+    </div>
+    </div>
+
+    <div class="campo">
+      <label for="email">Email Address<span class="required">*</span></label>
+      <input id="email" type="email" name="email">
+      <span class="error" aria-live="polite"></span>
+    </div>
+
+    
+        <!-- seleccion de tipo de consulta // con fieldset -->
+
+
+    <fieldset class="field">
+      <legend>Query Type<span class="required">*</span></legend>
+
+    
+    <div class="radio-group">
+      <label>
+        <input type="radio" name="queryType" value="general">
+        General Enquiry
+      </label>
+
+    <label>
+      <input type="radio" name="queryType" value="support">
+      Support Request
+    </label>
+    </div>
+
+    <span class="error" aria-live="polite"></span>
+</fieldset> 
+
+    <div class="campo">
+      <label for="message">Message<span class="required">*</span></label>
+      <textarea id="message" name="message"></textarea>
+      <span class="error" aria-live="polite"></span>
+    </div>
+
+<!-- Checkbox-->
+
+ <div class="consent-field">
+  <label>
+    <input type="checkbox" name="consent">
+    I consent to being contacted by the team
+    <span class="required">*</span>
+  </label>
+    
+  <span class="error" aria-live="polite"></span>
+ </div>
+  
+<!-- boton de enviar-->
+  <button type="submit">Submit</button>
+
+</form>
+
+<footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">JaSampol</a>.
+  </footer>
+
+  </section>
+  </main> 
+
+
+
+  <div class="toast" role="status" aria-live="polite" hidden>
+  <span class="toast-icon">✔</span>
+  <span class="toast-text">
+    <strong>Message Sent!</strong><br>
+    Thanks for completing the form. We'll be in touch soon!
+  </span>
+</div>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
